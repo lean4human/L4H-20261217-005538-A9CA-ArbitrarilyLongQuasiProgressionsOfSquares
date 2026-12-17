@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005538-A9CA-ArbitrarilyLongQuasiProgressionsOfSquares",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "47cccb061993cd9d51e0aef0a4ecdf4e829201b0b77b26578210d61406effb17",
+      "source": {
+        "revision": "beaa8bc3138d4b87d3f91f5ec071defa31d0ec82",
+        "path": "README.md",
+        "sha256": "1b4c0846cf1ce8cefb4f893232503ade17c7620c360e2ce04631d0bb9c0fc6d1",
+        "authors": [
+          "Tom C. Brown",
+          "Paul Erdős",
+          "Allen R. Freedman"
+        ],
+        "locator": "Erdős Problems no. 782, first question in the problem text. For the strict-increase convention and its equivalent bounded-length conjecture, see Brown, Freedman and Shiue (2003), Section 3, p. 190, the general definition and closing paragraph.",
+        "prior_credit": "Erdős Problems attributes the question to Brown, Erdős and Freedman. Brown, Freedman and Shiue proved that infinitely many four-term examples have gap diameter one and conjectured a length bound for each fixed diameter."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a positive integer $C$ such that for every positive integer $k$ there are square numbers $x_1,\\ldots,x_k$ and a positive integer $d$ satisfying the following inequalities?\n$$\nx_i+d\\le x_{i+1}\\le x_i+d+C \\qquad (1\\le i<k)\n$$",
+          "title": "Arbitrarily long quasi-progressions of squares",
+          "value": "This formulation fixes one gap diameter bound for all lengths and makes strict increase explicit. A proof or disproof would settle whether the lengths can be unbounded for a fixed diameter."
+        },
+        "zh": {
+          "statement": "是否存在正整数 $C$，使得对每个正整数 $k$，都有平方数 $x_1,\\ldots,x_k$ 和正整数 $d$，满足下列条件？\n$$\nx_i+d\\le x_{i+1}\\le x_i+d+C \\qquad (1\\le i<k)\n$$",
+          "title": "平方数中任意长的准等差数列",
+          "value": "这一表述将公差区间的宽度上界固定为与长度无关的常数，并明确要求数列严格递增。证明或否证能回答固定宽度下数列长度能否无界。"
+        }
+      }
+    }
+  }
 }
